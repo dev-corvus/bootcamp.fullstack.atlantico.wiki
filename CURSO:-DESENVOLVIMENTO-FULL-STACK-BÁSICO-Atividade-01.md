@@ -34,3 +34,34 @@
 ![image](https://github.com/user-attachments/assets/e196dada-dcfc-406d-8fe5-031f6631453e)
 
 A entidade clientes composta pelo id do cliente, nome, CPF e telefone pode realizar uma ou mais matrículas na entidade planos de atributos: id do plano, nome, valor mensal e duração. Pode ser que o cliente nunca faça a matrícula, porém se fizer cada matrícula pertence a somente um cliente. Da mesma forma funciona com o plano, pode ser que o cliente nunca escolha o plano, mas se escolher cada plano deve pertencer a apenas um indivíduo. O plano pode possuir uma ou mais atividades com o nome e o id da atividade. Pode ser que o plano não possui uma atividade, mas se a atividade existir ela deve pertencer a um plano. Cada atividade ocorre uma vez em um ou mais de um horário e dia da semana.
+
+# 4 - Crie uma base de dados chamada Biblioteca com as tabelas a seguir:
+● Livros (ISBN, título, autor, ano_publicacao)
+● Membros (ID_MEMBRO, nome, endereço, cidade)
+● Empréstimos (ID_EMPRÉSTIMO, ISBN, ID_MEMBRO, data_empréstimo,
+data_devolucao)
+
+## Insira os seguintes registros:
+LIVROS:
+● (978-3-16-148410-0, "O Senhor dos Anéis", "J.R.R. Tolkien", 1954)
+● (978-0-262-54143-2, "A Arte da Guerra", "Sun Tzu", 500 a.C.)
+● (978-0-06-112008-4, "O Sol é Para Todos", "Harper Lee", 1960)
+
+MEMBROS:
+● (1, "ANA SILVA", "RUA DOS SONHOS", "SÃO PAULO")
+● (2, "CARLOS PEREIRA", "AVENIDA LIBERDADE", "RIO DE JANEIRO")
+● (3, "MARIA OLIVEIRA", "RUA DA PAZ", "NATAL")
+
+EMPRÉSTIMOS:
+● (1, 978-3-16-148410-0, 1, '2023-01-10', '2023-01-17')
+● (2, 978-0-262-54143-2, 2, '2023-01-12', '2023-01-19')
+● (3, 978-0-06-112008-4, 3, '2023-01-15', NULL)
+
+## Crie queries SQL que respondam os cenários abaixo:
+a) Encontre o título dos livros que foram emprestados a membros de São Paulo.
+b) Encontre o número de empréstimos realizados por cada membro.
+c) Liste os membros que não devolveram livros até a data atual.
+d) Encontre quantos livros foram publicados antes do ano 2000.
+e) Liste todos os livros que ainda não foram emprestados.
+f) Encontre o título do livro mais emprestado, ou seja, o que possui o maior número de
+empréstimos.
