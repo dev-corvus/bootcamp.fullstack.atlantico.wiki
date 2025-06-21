@@ -59,18 +59,18 @@ EMPRÉSTIMOS:
 
 ## Crie queries SQL que respondam os cenários abaixo:
 - a) Encontre o título dos livros que foram emprestados a membros de São Paulo.
-SELECT titulo.Livros
-FROM Biblioteca
-INNER JOIN Emprestimos ON id_emprestimo = id_membro;
-WHERE cidade = "SÃO PAULO"
+`SELECT titulo.Livros`
+`FROM Biblioteca`
+`INNER JOIN Emprestimos ON id_emprestimo = id_membro;`
+`WHERE cidade = "SÃO PAULO"`
 - b) Encontre o número de empréstimos realizados por cada membro.
-SELECT COUNT(id_emprestimos), nome?
-FROM Biblioteca
-GRUPY BY id_membro
+`SELECT COUNT(id_emprestimos), nome?`
+`FROM Biblioteca`
+`GRUPY BY id_membro`
 - c) Liste os membros que não devolveram livros até a data atual.
 - d) Encontre quantos livros foram publicados antes do ano 2000.
-SELECT COUNT(livros), titulo
-FROM Biblioteca
-WHERE ano_publicacao < 2000
+`SELECT COUNT(livros), titulo`
+`FROM Biblioteca`
+`WHERE ano_publicacao < 2000`
 - e) Liste todos os livros que ainda não foram emprestados.
 - f) Encontre o título do livro mais emprestado, ou seja, o que possui o maior número de empréstimos.
