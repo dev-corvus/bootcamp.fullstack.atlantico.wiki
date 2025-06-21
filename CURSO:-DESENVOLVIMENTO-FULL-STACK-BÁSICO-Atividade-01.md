@@ -59,10 +59,12 @@ EMPRÉSTIMOS:
 
 ## Crie queries SQL que respondam os cenários abaixo:
 - a) Encontre o título dos livros que foram emprestados a membros de São Paulo.
-`SELECT titulo.Livros`
-`FROM Biblioteca`
-`INNER JOIN Emprestimos ON id_emprestimo = id_membro;`
-`WHERE cidade = "SÃO PAULO"`
+`SELECT Livros.titulo`
+`FROM Emprestimos`
+`JOIN Membros ON Emprestimos.ID_MEMBRO = Membros.ID_MEMBRO`
+`JOIN Livros ON Emprestimos.ISBN = Livros.ISBN`
+`WHERE Membros.cidade = 'SÃO PAULO';`
+
 - b) Encontre o número de empréstimos realizados por cada membro.
 `SELECT COUNT(id_emprestimos), nome?`
 `FROM Biblioteca`
