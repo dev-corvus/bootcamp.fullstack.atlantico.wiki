@@ -66,13 +66,29 @@ EMPRÉSTIMOS:
 `WHERE Membros.cidade = 'SÃO PAULO';`
 
 - b) Encontre o número de empréstimos realizados por cada membro.
-`SELECT COUNT(id_emprestimos), nome?`
-`FROM Biblioteca`
-`GRUPY BY id_membro`
+`SELECT COUNT(ID_EMPRÉSTIMO), nome`
+`FROM Emprestimos`
+`JOIN Membros ON Emprestimos.ID_MEMBRO = Membros.ID_MEMBRO`
+`GROUP BY ID_MEMBRO;`
+
 - c) Liste os membros que não devolveram livros até a data atual.
+`SELECT nome`
+`FROM Emprestimos`
+`JOIN Membros ON Emprestimos.ID_MEMBRO = Membros.ID_MEMBRO`
+`WHERE data_devolucao IS NULL;`
+
 - d) Encontre quantos livros foram publicados antes do ano 2000.
 `SELECT COUNT(livros), titulo`
-`FROM Biblioteca`
+`FROM Livros`
 `WHERE ano_publicacao < 2000`
+
 - e) Liste todos os livros que ainda não foram emprestados.
+`SELECT L.titulo`
+`FROM Livros L`
+`LEFT JOIN Emprestimos E ON L.ISBN = E.ISBN`
+`WHERE E.ISBN IS NULL;`
+
 - f) Encontre o título do livro mais emprestado, ou seja, o que possui o maior número de empréstimos.
+`SELECT ISBN, COUNT(*) AS total_emprestimos`
+`FROM Emprestimos`
+`GROUP BY ISBN;`
