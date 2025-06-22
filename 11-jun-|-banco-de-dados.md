@@ -13,44 +13,26 @@
 
 ## modelagem de dados relacional
 ### entity is a real-world object or concept about which data is stored: a customer, product, or order.
-> ○ Entidades fortes: que existem independentemente;
-> ○ Entidades fracas: que dependem de outras para existir e não têm
-> atributos próprios de identificação;
-> ○ Entidades associativas: usadas para conectar entidades a
-> relacionamentos.
+- **Entidades fortes**: que existem independentemente;
+- **Entidades fracas**: que dependem de outras para existir e não têm atributos próprios de identificação;
+- **Entidades associativas**: usadas para conectar entidades a relacionamentos.
 
 ### attributes are characteristics of an entity that describe it: customer's name, email, or address
-> ○ Atributo Simples: São indivisíveis, como o CPF, que não pode ser
-> dividido em partes menores.
-> ○ Atributo Composto: Podem ser subdivididos em partes menores, como
-> o endereço, que inclui cidade, estado, rua e CEP.
-> ○ Atributo Multivalorado: Podem ter um ou vários valores associados,
-> como o telefone de um cliente, que pode ter um ou mais números.
-> ○ Atributo Derivado: Dependem de outro atributo ou entidade para existir,
-> como a idade, que é derivada da data de nascimento.
-> ○ Atributo Chave: Utilizado para identificar exclusivamente uma
-> entidade, como o CPF, que é único para cada pessoa.
-
+- **Atributo Simples**: São indivisíveis, como o CPF, que não pode ser dividido em partes menores.
+- **Atributo Composto**: Podem ser subdivididos em partes menores, como o endereço, que inclui cidade, estado, rua e CEP.
+- **Atributo Multivalorado**: Podem ter um ou vários valores associados, como o telefone de um cliente, que pode ter um ou mais números.
+- **Atributo Derivado**: Dependem de outro atributo ou entidade para existir, como a idade, que é derivada da data de nascimento.
+- **Atributo Chave**: Utilizado para identificar exclusivamente uma entidade, como o CPF, que é único para cada pessoa.
 
 ### relationships are associations between two or more entities: customer placing an order or an order containing products
-> ○ Relacionamento de UM PARA UM (1:1): Onde uma entidade está
-> diretamente associada a apenas uma ocorrência de outra entidade.
-> ○ Relacionamento de UM PARA MUITOS (1:N): Aqui, uma entidade está
-> associada a várias ocorrências de outra entidade, enquanto esta última
-> pode estar associada a apenas uma ocorrência da primeira.
-> ○ Relacionamento de MUITOS PARA MUITOS (N:N): Ambas as
-> entidades podem se associar a várias ocorrências uma da outra.
+- **Relacionamento de UM PARA UM (1:1)**: Onde uma entidade está diretamente associada a apenas uma ocorrência de outra entidade.
+- **Relacionamento de UM PARA MUITOS (1:N)**: Aqui, uma entidade está associada a várias ocorrências de outra entidade, enquanto esta última pode estar associada a apenas uma ocorrência da primeira.
+- **Relacionamento de MUITOS PARA MUITOS (N:N)**: Ambas as entidades podem se associar a várias ocorrências uma da outra.
 
 ### modelos
-● Modelo Conceitual: É uma representação abstrata dos requisitos de negócios
-e das relações entre os dados. É independente de qualquer tecnologia de
-banco de dados específica e foca nos requisitos do usuário.
-● Modelo Lógico: Representa como os dados serão armazenados em um
-banco de dados específico. Ele inclui tabelas, colunas, chaves primárias e
-estrangeiras, e outros elementos específicos do SGBD escolhido.
-● Modelo Físico: Refere-se à implementação real do modelo lógico em um
-SGBD específico. Inclui detalhes como tipos de dados, índices e restrições de
-integridade.
+- **Modelo Conceitual**: É uma representação abstrata dos requisitos de negócios e das relações entre os dados. É independente de qualquer tecnologia de banco de dados específica e foca nos requisitos do usuário.
+- **Modelo Lógico**: Representa como os dados serão armazenados em um banco de dados específico. Ele inclui tabelas, colunas, chaves primárias e estrangeiras, e outros elementos específicos do SGBD escolhido.
+- **Modelo Físico**: Refere-se à implementação real do modelo lógico em um SGBD específico. Inclui detalhes como tipos de dados, índices e restrições de integridade.
 
 ### dinamica - problematica vendas em uma loja de varejo
 ![image.png](attachment:e0e6305b-af96-477d-b4e0-f4a08c025176:image.png)
