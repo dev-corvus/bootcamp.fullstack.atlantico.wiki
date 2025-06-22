@@ -1,5 +1,5 @@
 # dado x informação x conhecimento
-![image.png](attachment:5de42324-0e35-4cf1-a814-ba17f61e481b:image.png)
+![image](https://github.com/user-attachments/assets/5de42324-0e35-4cf1-a814-ba17f61e481b)
 
 ***
 # sgbd - sistema de gerenciamento de banco de dados (dbms)
