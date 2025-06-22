@@ -1,4 +1,5 @@
-# dado x informação x conhecimento
+# 11/06 modelagem de banco de dados
+## dado x informação x conhecimento
 ![image](https://github.com/user-attachments/assets/5de42324-0e35-4cf1-a814-ba17f61e481b)
 
 ***
